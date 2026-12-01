@@ -505,3 +505,48 @@ Ripresa la contraddizione di F20.c. Verifiche fatte oggi:
 **Cautela residua (dichiarata, non nascosta).** Resta il rischio opposto: METROPOLIS *potrebbe* avere un SGSI non esposto sul sito. Prima di un invio che poggia sull'assenza, la verifica definitiva è la ricerca del certificato nel registro Accredia o una richiesta diretta. **Non cancellare questo dubbio dal documento**: chi scrive a METROPOLIS afferma implicitamente che non ha la 27001, e deve poterlo sostenere. **Stato: bersaglio possibile, terzo in ordine, con verifica Accredia da fare prima dell'invio.**
 
 **Nota di rigore sull'onere della prova.** F20.c diceva "non scrivere finché la contraddizione non è sciolta". La contraddizione *è* sciolta nel senso che conta: **la fonte che affermava la 27001 non è qualificata** (catalogo promozionale, non registro). Non è sciolta nel senso che non abbiamo ancora la prova *positiva* dell'assenza. Le due cose vanno tenute distinte: la prima basta per mettere METROPOLIS in lista, la seconda serve prima di premere invio.
+
+---
+
+## F22 — La prima scadenza che cade sopra il fornitore: il Referente CSIRT entro il 31 dicembre 2026, e le notifiche dal 1° gennaio 2027 [PRIMARIA, 1 dicembre 2026]
+
+**Perché è nuovo rispetto a F2.** F2 diceva che il termine delle *misure di sicurezza* è di coorte (18 mesi dalla comunicazione → ottobre 2026 o 31 luglio 2027) e non una data unica. Vero, e resta vero. Ma F2 guardava solo le **misure di sicurezza**. Ri-verificando oggi le FAQ ACN alla luce delle determinazioni di aprile 2026, emerge un **secondo binario di scadenze**, con date di calendario fisse e molto più vicine — e con un effetto diretto sul canale di vendita del fornitore.
+
+### F22.a — Le tre date fisse per i soggetti inseriti nell'elenco nel 2026 [PRIMARIA]
+
+Per i soggetti inseriti per la prima volta nell'elenco NIS **nel corso del 2026** (Determinazione ACN **n. 127434/2026** del 13 aprile 2026, applicabile dal 30 aprile 2026, che integra la Det. 379907/2025):
+
+- **31 dicembre 2026** — **designazione del Referente CSIRT** tramite la procedura telematica del Portale ACN (Det. ACN 127437/2026, art. 7, comma 1: «entro il 31 dicembre dell'anno in cui il soggetto NIS è stato inserito … nell'elenco dei soggetti NIS»);
+- **1° gennaio 2027** — **decorrenza dell'obbligo di notifica degli incidenti significativi di base** (pre-notifica a 24 ore, notifica completa a 72 ore — incrocia F6);
+- **31 luglio 2027** — adozione delle **misure di sicurezza di base** (Allegati 1-2 Det. 379907/2025).
+
+Per i soggetti inseriti **nel 2025** i termini restano quelli di F2 (notifiche da gennaio 2026, misure entro ottobre 2026): **invariati**.
+
+**Fonti primarie (lette il 1° dicembre 2026):**
+- ACN, "NIS: online le determine sugli adempimenti per i nuovi soggetti e sulle modalità di accesso alla piattaforma ACN", 13 aprile 2026 — <https://www.acn.gov.it/portale/en/w/nis-online-le-determine-sugli-adempimenti-per-i-nuovi-soggetti-e-sulle-modalita-di-accesso-alla-piattaforma-acn> — «per i nuovi soggetti NIS registratisi nel 2026 l'obbligo di notifica degli incidenti significativi di base decorre a partire dal primo gennaio 2027 (ed è quindi necessario designare il referente CSIRT entro fine 2026) e le misure di sicurezza di base devono essere adottate entro luglio 2027».
+- ACN, FAQ "Profili generali", **GEN.7** ("Quali sono le principali scadenze previste per i soggetti?") — <https://www.acn.gov.it/portale/faq/nis/profili-generali> — elenca le tre voci come scadenze ufficiali (novembre 2026: «Dal nono mese successivo alla ricezione della notifica di inserimento …, oppure dal 1° gennaio 2027, per i soggetti inseriti … nel 2026, adempimento agli obblighi di base in materia di notifica di incidente»).
+- Determinazione ACN **n. 127437/2026** (testo firmato), **art. 7**, commi 1-5 — <https://www.acn.gov.it/portale/documents/d/guest/detacn_piattaformanis_251218-v9_signed> (PDF già archiviato in `fonti/det-ACN-127437-2026.pdf`). Citazione verbatim del comma 1: «Il referente CSIRT è una persona fisica designata dal punto di contatto, tramite la dedicata procedura telematica resa disponibile dal Portale ACN, entro il 31 dicembre dell'anno in cui il soggetto NIS è stato inserito … nell'elenco dei soggetti NIS.»
+- Verifica incrociata secondaria (coerente): 01net, <https://01net.it/nis2-scadenze-fine-2026-obblighi-cybersecurity-imprese>; CMS Law, <https://cms.law/it/ita/publication/pubblicate-le-nuove-determinazioni-acn-127434-2026-e-127437-2026>.
+
+### F22.b — Il Referente CSIRT: cos'è, chi lo nomina, cosa serve [PRIMARIA]
+
+Dal testo primario (Det. 127437/2026, art. 7) e dalle FAQ ACN "Ruoli e procedure", RCS.1-RCS.3 (<https://www.acn.gov.it/portale/faq/nis/ruoli-e-procedure>):
+
+- È una **persona fisica designata dal Punto di contatto** (non dal titolare NIS in proprio) tramite il **Portale ACN**, autenticandosi con **SPID/CIE personale**.
+- **Compito:** interloquire con lo CSIRT Italia e **effettuare le notifiche** degli artt. 25 e 26 del D.Lgs. 138/2024 per conto del soggetto.
+- **Requisiti (art. 7, comma 5):** competenze **almeno di base** in sicurezza informatica *e* in gestione degli incidenti informatici, **più** «una conoscenza approfondita dei sistemi informativi e di rete del soggetto per conto del quale operano». Il terzo requisito è il più selettivo: chi notifica entro 24 ore deve sapere *quali* sistemi sono coinvolti e *cosa* ospitano.
+- **Sostituti:** facoltativi, designati con la stessa procedura, stessi requisiti.
+- **Esternalizzazione:** **consentita** per il Referente CSIRT (a differenza del Punto di contatto, che non può essere esternalizzato) — FAQ RCS.1/RCS.3: si può designare, ad esempio, «un responsabile del SOC/CERT o della gestione dell'infrastruttura IT esternalizzato». Nelle organizzazioni piccole **Punto di contatto e Referente CSIRT possono coincidere**, purché la persona sia interna. Entità finanziarie soggette a **DORA** (Reg. UE 2022/2554): esenti, con facoltà di adesione volontaria (Det. 127437/2026, art. 7, comma 6).
+
+### F22.c — La conseguenza commerciale: una scadenza datata che vale per il **fornitore**, non solo per il soggetto NIS
+
+F2 lasciava aperto il problema di vendita: il termine delle misure è di *coorte*, quindi un fornitore può rimandare ("ne parliamo"). F22 aggiunge una data **fissa, vicina e non rimandabile**: **31 dicembre 2026** per la designazione del Referente CSIRT; **1° gennaio 2027** per l'obbligo di notifica.
+
+**Perché tocca il fornitore.** Il soggetto NIS che deve nominare in fretta un Referente CSIRT con «conoscenza approfondita dei sistemi informativi e di rete» e competenze di gestione incidenti si guarda intorno proprio verso **chi già gestisce tecnicamente quei sistemi** — cioè il suo fornitore ICT/MSP. Due letture, entrambe vere:
+
+1. **Leva diretta.** Un fornitore ICT che non ha un Referente CSIRT né una procedura di notifica a 24 ore **non può essere designato** dal suo cliente (mancano i requisiti dell'art. 7, c. 5), oppure lo è sulla carta e non regge una prova. La domanda "sapete notificare un incidente allo CSIRT Italia in 24 ore, con un nome e una procedura scritta?" è già una diagnosi.
+2. **Leva temporale.** Dal 1° gennaio 2027 l'obbligo decorre: chi non ha il processo lo scopre quando arriva il primo incidente, con la finestra di 24 ore che si apre nel momento peggiore. La diagnosi diventata urgente non è più la gap analysis delle 37 misure (rimandabile) — è **la capacità di designare un referente e notificare in 24 ore**.
+
+**Cautela sull'uso.** La designazione del Referente CSIRT è obbligo **del soggetto NIS**, non del suo fornitore: non va affermato il contrario. Il fornitore è toccato in due modi verificabili — (i) è il candidato naturale a *essere* il referente per il suo cliente, e (ii) riceverà le clausole contrattuali della supply chain (F21/F18) che chiedono la stessa capacità di notifica. L'affermazione vendibile è quindi: «il tuo cliente che è soggetto NIS ha una scadenza al 31/12/2026 per nominare un referente che sappia notificare in 24 ore — e tu sei la persona che quel cliente guarda». Non: «anche tu sei obbligato a nominare un referente».
+
+**Nota di precisione sull'anno di inserimento.** «Inserito nel 2026» significa comunicazione di inserimento ricevuta nel 2026 (art. 7, c. 3, lett. a), D.Lgs. 138/2024). Un fornitore/PMI che *non sa* in che anno è stato inserito (o se lo è) **ha già la prima domanda da farsi** — ed è la stessa domanda che apre il Check-up NIS2 (F2).

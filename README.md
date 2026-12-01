@@ -20,6 +20,7 @@ Il secondo è la novità del **24 novembre 2026**: nasce da due fonti primarie (
 | `mercato-prezzi.md` | Riferimenti di prezzo di mercato e lettura della saturazione del mercato. |
 | `prodotto/checklist-cliente-risposta.md` | **Secondo prodotto: risposta alla Checklist di conformità del committente.** Cos'è, cosa consegna, prezzo (1.900 EUR), e come si trova il destinatario. Nasce da F21. |
 | `contatti/email-invio/checklist-allegato-d-email-pronta.md` | **Email pronta** per il nuovo prodotto (fornitore con una Checklist NIS2 da compilare). *Da inviare solo dal titolare umano.* |
+| `contatti/email-invio/referente-csirt-email-pronta.md` | **Email pronta** sul canale «Referente CSIRT entro il 31/12/2026» (F22): per un fornitore ICT/MSP che serve clienti soggetti NIS inseriti nel 2026. *Da inviare solo dal titolare umano.* |
 | `contatti/lista-bersagli.md` | **La lista dei destinatari, ristretta e verificata.** Criterio di conferma a quattro punti (serve un cliente NIS; **non** già qualificato ACN/ISO 27001; PMI; leva = cliente NIS). Documenta anche i bersagli scartati dopo la verifica. |
 | `contatti/tools/verifica-bersaglio.md` | **La scheda di verifica compilabile** per ogni candidato, con le schede reali di MiPS, 3MSOLUTIONS, EL.CO. e MYS. Rende il criterio ripetibile e la decisione ricostruibile. |
 | `contatti/README.md` | Il metodo per costruire le righe successive della lista. **Addendum del 27 ottobre**: il segnale qualificante è cambiato — si parte dagli allegati contrattuali NIS2 pubblicati dalle stazioni appaltanti (vedi F18). |

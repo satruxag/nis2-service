@@ -50,5 +50,8 @@ Le misure di sicurezza del primo periodo di applicazione (art. 42 decreto NIS), 
 ## Incidente significativo di base
 Le fattispecie di incidente notificabili allo CSIRT Italia, definite negli Allegati 3 e 4 della medesima Determina. La notifica è composta da fasi con termini propri (pre-notifica a 24 ore, notifica completa a 72 ore).
 
+## Referente CSIRT
+Persona fisica che, per conto di un soggetto NIS, interloquisce con lo CSIRT Italia ed effettua le notifiche degli incidenti (artt. 25 e 26 D.Lgs. 138/2024). È **designata dal Punto di contatto** tramite Portale ACN (non dal soggetto in proprio) **entro il 31 dicembre dell'anno di inserimento in elenco**. Requisiti: competenze almeno di base in sicurezza informatica e gestione incidenti, più conoscenza approfondita dei sistemi informativi e di rete del soggetto. Può essere **esterna** (a differenza del Punto di contatto) e può coincidere con il Punto di contatto nelle organizzazioni piccole. Fonti: Det. ACN 127437/2026, art. 7; FAQ ACN RCS.1-3. Distinto da:
+
 ## Punto di contatto
 Persona designata dal rappresentante legale che opera la registrazione e intrattiene i rapporti con l'ACN. È un ruolo giuridico, non un ruolo tecnico: può coincidere con il tecnico, ma non è definito dalle competenze tecniche.

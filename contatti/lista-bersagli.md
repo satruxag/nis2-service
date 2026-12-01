@@ -97,3 +97,17 @@ Il criterio 2 è anche il modo per **trovarne di nuovi in fretta**: sul Portale 
 - L'invio richiede il **titolare umano** e il suo account. Nessuna email parte da qui.
 - **Nessun cliente esistente va dichiarato** in questi materiali.
 - Prima di ogni invio: sostituire tutti i segnaposto e rileggere i fatti di `fonti.md` che l'email cita.
+
+---
+
+## Addendum 1° dicembre 2026 — il canale «Referente CSIRT entro il 31/12/2026» (F22)
+
+**Cosa cambia.** F22 introduce una scadenza **fissa e vicinissima** che non esisteva nei materiali precedenti: per i soggetti inseriti nell'elenco NIS **nel 2026**, la designazione del **Referente CSIRT** va fatta **entro il 31/12/2026**, e dal **1° gennaio 2027** decorre l'obbligo di notifica incidenti (Det. ACN 127437/2026, art. 7; FAQ ACN GEN.7). Sono ~30 giorni. A differenza del termine delle misure (F2, di coorte e quindi rimandabile), **questa è una data di calendario**.
+
+**Nuovo criterio di selezione (si aggiunge ai quattro, non li sostituisce).** Un candidato è **più forte** se il suo cliente NIS ha **comunicazione di inserimento nel 2026**: quel cliente è in finestra di adempimento *adesso*, e il suo fornitore ICT è la persona a cui chiederà di essere designato Referente CSIRT o di predisporre la procedura di notifica a 24 ore. Il segnale da cercare nella ricerca: contratti/forniture firmati nel 2026 a committenti che hanno annunciato l'inserimento in elenco nel 2026.
+
+**Email dedicata:** `contatti/email-invio/referente-csirt-email-pronta.md`.
+
+**Avvertenza di rigore (da non perdere).** L'obbligo di nominare il Referente CSIRT è **del soggetto NIS**, non del fornitore. L'email non afferma il contrario: dice che *il cliente* del destinatario ha quella scadenza. Chi scrive «anche tu devi nominare un referente» sbaglia la norma e brucia il contatto. Il fornitore è toccato in due modi verificabili: (i) è il candidato naturale a *essere* il referente, (ii) riceve clausole di supply chain (F18/F21) che chiedono capacità di notifica in 24 ore.
+
+**Nota di cautela identica a MiPS.** Un MSP che organizza già eventi NIS2 conosce la scadenza. A lui non si scrive la data: gli si scrive un fatto operativo che gli serve per i suoi clienti (come si sostiene la designazione e la procedura a 24 ore, con un referto difendibile).
