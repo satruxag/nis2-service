@@ -31,6 +31,9 @@ Modulo (es. «Allegato D — Checklist di Conformità ICT & Cybersecurity») che
 ## Risposta alla Checklist di conformità
 Secondo prodotto di questo repo, distinto dal Check-up NIS2: affiancamento per compilare e sostenere la Checklist del committente. Consegna il modulo compilato, un registro delle evidenze per ogni voce sostenibile, l'elenco delle voci **non dichiarabili** e un piano di chiusura. Vende **urgenza** (scadenza contrattuale), non diagnosi. Il Check-up resta il prodotto di ingresso per chi non ha ancora una checklist in mano.
 
+## Azione del titolare
+Il passo che nessun materiale di questo repo può compiere: la firma e l'invio delle email, e l'incasso. È **meccanico, non intellettuale** — sostituire i segnaposto di firma e spedire da un account reale. Il foglio operativo che lo rende eseguibile in 15 minuti è `AZIONE-15-MINUTI.md`. Non è un termine di dominio nel senso del cliente, ma è il **collo di bottiglia dichiarato** del modello: finché non avviene, nessun documento aggiuntivo cambia il risultato.
+
 ## Check-up NIS2
 Il prodotto di questo repo: una valutazione a prezzo fisso e a scope chiuso che risponde alla domanda "siamo soggetti NIS, e cosa ci manca?". È un prodotto di *diagnosi*, non di remediation.
 

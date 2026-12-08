@@ -11,6 +11,7 @@ Il secondo è la novità del **24 novembre 2026**: nasce da due fonti primarie (
 
 | File | Cos'è |
 |---|---|
+| `AZIONE-15-MINUTI.md` | **⭐ Il foglio operativo per il titolare.** Quattro passi, 15 minuti, tre email pronte da inviare (ME.S.I.S., SINED, METROPOLIS). È l'unico file che serve leggere per far partire il primo contatto. |
 | `offerta-checkup.md` | **Scheda servizio, una pagina.** Cosa consegniamo, tempi, cosa non è compreso, prezzo. |
 | `email-primo-contatto.md` | **Due bozze di email a freddo** (una per soggetto NIS, una per fornitore di soggetto NIS) + note d'uso. *Da inviare solo dal titolare umano.* |
 | `traccia-checkup.md` | **Scaletta della call** di inquadramento: 50 domande in 3 blocchi, e l'ordine delle priorità nel referto. |
@@ -21,6 +22,7 @@ Il secondo è la novità del **24 novembre 2026**: nasce da due fonti primarie (
 | `prodotto/checklist-cliente-risposta.md` | **Secondo prodotto: risposta alla Checklist di conformità del committente.** Cos'è, cosa consegna, prezzo (1.900 EUR), e come si trova il destinatario. Nasce da F21. |
 | `contatti/email-invio/checklist-allegato-d-email-pronta.md` | **Email pronta** per il nuovo prodotto (fornitore con una Checklist NIS2 da compilare). *Da inviare solo dal titolare umano.* |
 | `contatti/email-invio/referente-csirt-email-pronta.md` | **Email pronta** sul canale «Referente CSIRT entro il 31/12/2026» (F22): per un fornitore ICT/MSP che serve clienti soggetti NIS inseriti nel 2026. *Da inviare solo dal titolare umano.* |
+| `contatti/email-invio/metropolis-email-pronta.md` | **Email pronta — terzo bersaglio** (F23): Metropolis S.r.l. / Punto Giallo®, fornitore di totem self-service a un parco clienti sanitario/PA (ASL Napoli 1, ASL Alessandria, San Raffaele…). Angolo tecnico: i totem gestiscono PagoPA/ANPR. *Da inviare solo dal titolare umano.* |
 | `contatti/lista-bersagli.md` | **La lista dei destinatari, ristretta e verificata.** Criterio di conferma a quattro punti (serve un cliente NIS; **non** già qualificato ACN/ISO 27001; PMI; leva = cliente NIS). Documenta anche i bersagli scartati dopo la verifica. |
 | `contatti/tools/verifica-bersaglio.md` | **La scheda di verifica compilabile** per ogni candidato, con le schede reali di MiPS, 3MSOLUTIONS, EL.CO. e MYS. Rende il criterio ripetibile e la decisione ricostruibile. |
 | `contatti/README.md` | Il metodo per costruire le righe successive della lista. **Addendum del 27 ottobre**: il segnale qualificante è cambiato — si parte dagli allegati contrattuali NIS2 pubblicati dalle stazioni appaltanti (vedi F18). |
@@ -80,3 +82,11 @@ Oggi il lavoro è stato di *verifica*, e ha prodotto due risultati opposti e una
 **(3) Rettifica di fonte.** L'URL `trasparenza.aslbi.piemonte.it/media/8520/download`, citato il 3 novembre come *Det. ASL Biella 642*, è in realtà la **Det. 680 del 26/06/2026** (PNRR telemedicina, € 118.623,04, quattro fornitori). I dati della Det. 642 (16 fornitori, P.IVA, importi) sono stati riletti sul PDF corretto (16 pagine) e confermati; ora le due determine sono separate in `fonti.md` (F19.a / F19.e). L'errore non ha toccato i dati — solo l'attribuzione.
 
 **Il singolo passo che sblocca il primo incasso:** il titolare apre `contatti/email-invio/mesis-email-pronta.md`, inserisce la propria firma (P.IVA, telefono, email) e invia a `mesis@mesis.it`. Tutto il resto è verificato.
+
+**Aggiornato l'8 dicembre 2026 — il terzo bersaglio si conferma, e il collo di bottiglia si sposta sull'invio.**
+
+METROPOLIS S.r.l. / Punto Giallo® (Assago) passa da bersaglio *possibile* a **confermato**: sia il sito `puntogiallo.it` sia il registro Kompass espongono solo **ISO 9001:2015**, nessuna ISO 27001, su due fonti indipendenti; il parco clienti pubblicato è quasi tutto sanitario/PA (ASL Napoli 1, ASL Alessandria, San Raffaele, Regione Lombardia, Comune di Roma/Bologna). Vedi `fonti.md` **F23**. Con METROPOLIS, la lista ha **tre email pronte e tre destinatari confermati** (ME.S.I.S., SINED, METROPOLIS), ciascuno con un angolo diverso.
+
+Con tre email pronte, il valore di scrivere un quarto materiale è **quasi zero**: il blocco non è più l'informazione, è l'invio. Per questo è stato scritto **`AZIONE-15-MINUTI.md`** — quattro passi che rendono l'invio meccanico (sostituire 4 segnaposto, inviare 3 email, registrare gli esiti). **Un quarto bersaglio aggiungerebbe un'ora di lavoro e nessun euro.**
+
+**Il singolo passo che sblocca il primo incasso:** il titolare apre `AZIONE-15-MINUTI.md`, esegue i quattro passi (firma → ME.S.I.S. → SINED + METROPOLIS → registra esiti). La prima email parte in 5 minuti.
