@@ -83,6 +83,10 @@ Oggi il lavoro è stato di *verifica*, e ha prodotto due risultati opposti e una
 
 **Il singolo passo che sblocca il primo incasso:** il titolare apre `contatti/email-invio/mesis-email-pronta.md`, inserisce la propria firma (P.IVA, telefono, email) e invia a `mesis@mesis.it`. Tutto il resto è verificato.
 
+**Aggiornato il 15 dicembre 2026 — l'ultimo candidato senza verifica è chiuso (escluso), la lista non ha più buchi.**
+
+REKORDATA S.R.L. (l'ultima riga «da completare» della lista bersagli) è **esclusa**: è certificata **ISO/IEC 27001:2022**, ha **85 dipendenti** e € 72,7 M di fatturato, ed è un integratore con linea *Cybersecurity Solutions*. Tre criteri su quattro cadono. Vedi `fonti.md` **F24**. Effetto: la lista bersagli passa da *«tre destinatari pronti + un buco»* a **tre destinatari pronti e nessuna riga aperta**. La verifica del registro **Accredia** per METROPOLIS resta l'unico controllo positivo non eseguito (endpoint non interrogabile: la ricerca Accredia è JS/sessione, non estraibile via HTTP — l'assenza di risultato **non** è prova di assenza di certificato); resta dichiarata come cautela residua in F23, non nascosta.
+
 **Aggiornato l'8 dicembre 2026 — il terzo bersaglio si conferma, e il collo di bottiglia si sposta sull'invio.**
 
 METROPOLIS S.r.l. / Punto Giallo® (Assago) passa da bersaglio *possibile* a **confermato**: sia il sito `puntogiallo.it` sia il registro Kompass espongono solo **ISO 9001:2015**, nessuna ISO 27001, su due fonti indipendenti; il parco clienti pubblicato è quasi tutto sanitario/PA (ASL Napoli 1, ASL Alessandria, San Raffaele, Regione Lombardia, Comune di Roma/Bologna). Vedi `fonti.md` **F23**. Con METROPOLIS, la lista ha **tre email pronte e tre destinatari confermati** (ME.S.I.S., SINED, METROPOLIS), ciascuno con un angolo diverso.

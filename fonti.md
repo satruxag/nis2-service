@@ -568,3 +568,17 @@ Ripresa la cautela residua di F21.d ("METROPOLIS potrebbe avere un SGSI non espo
 **Cautela residua (dichiarata, non nascosta).** Due verifiche che restano aperte e vanno chiuse prima di affermare l'*assenza* di un SGSI: (i) ricerca del certificato **ISO 27001 nel registro Accredia** (il registro Accredia non è stato interrogabile via questa run — l'endpoint `accredia.it/organismi-certificati/` non ha restituito contenuto utile); (ii) conferma che la P.IVA 10368880158 corrisponda alla stessa entità della ragione sociale «METROPOLIS SRL» sul contratto ASL Biella (finora associata per sede e nome, non letta sull'atto in modo univoco). La prima è un controllo positivo; la seconda evita un'omonimia (lezione di F19 SYSTEM TECHNOLOGY).
 
 **Conseguenza sulla lista.** METROPOLIS **promosso da "possibile" a "confirmato"**: terzo destinatario, con email dedicata. **La lista dei destinatari pronti all'invio passa da due a tre**: #4 ME.S.I.S. (micro, un contratto), #15 SINED (due contratti), #5 METROPOLIS (micro, cliente NIS nominato + merito di sostanza: i totem toccano pagamenti e identità digitale).
+
+---
+
+## F24 — REKORDATA esclusa: la riga 6 «da completare» della lista bersagli si chiude con un no [verifica, 15 dicembre 2026]
+
+La lista bersagli portava **REKORDATA S.R.L.** (P.IVA 05185750014, Napoli) come riga 6 con esito **«da completare»**: era l'ultimo candidato rimasto senza verifica dopo che la Determinazione ASL Biella l'aveva nominata tra i fornitori con contratto in essere (F19). Verifica fatta oggi:
+
+- **Certificazione ISO/IEC 27001:2022 — PRESENTE.** Fonte: le pagine pubbliche del Gruppo (`espresso.it`, marchio del gruppo), che ripetono su più pagine la dicitura «Rekordata è una società certificata ISO 9001, ISO 14001 e **ISO/IEC 27001:2022**» (<https://espresso.it/faq>, <https://espresso.it/scuola>, lette il 15/12/2026>). Conferma indipendente su profilo aziendale terzo: «ISO 9001, ISO 14001, ISO 27001 compliance… operations certified to ISO 27001:2022» (<https://akta.pro/company-profiles/000d29q/rekor-data>).
+- **Dimensione — grande impresa.** Registro imprese (`ufficiocamerale.it/7148/rekordata-srl`): **85 dipendenti** (2026), **€ 72.710.788** di fatturato (2025), sede Napoli, REA 1122413, controllata di R-Store S.p.A., **10 filiali** in Italia. Una struttura di questa taglia **ha** una funzione di compliance interna.
+- **Profilo — integratore/semi-concorrente.** Multi-vendor systems integrator (Apple/Adobe/Lenovo/Google/Jamf partner) con una linea **Cybersecurity Solutions** esplicita e offerta di *compliance support* certificata ISO 27001. Vende lo stesso tipo di servizio.
+
+**Esito: ESCLUSA dall'invio.** Tre dei quattro criteri cadono insieme (criterio 2: ha già ISO 27001; criterio 3: non è una micro-impresa senza struttura; criterio 4-bis: è un semi-concorrente attrezzato). La riga 6 della lista bersagli passa da «da completare» a **ESCLUSO**.
+
+**Nota metodologica (riuso del criterio).** REKORDATA è la quarta esclusione per «ha già ISO 27001» (dopo AXIOS, GIADA PROGETTI, SHORR KAN) e la seconda per «è un concorrente» (dopo LIZARD). Il tasso di esclusione sui candidati verificati resta alto — **oltre la metà dei fornitori con contratto NIS documentato sono già coperti o sono concorrenti** — e questo conferma, non smentisce, la ragione del prezzo basso del Check-up: il bersaglio reale è la fascia micro-impresa a 2-20 dipendenti, che è minoritaria ma esiste (ME.S.I.S., METROPOLIS).

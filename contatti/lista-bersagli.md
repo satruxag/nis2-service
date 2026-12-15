@@ -1,6 +1,6 @@
 # Lista bersagli — a chi si scrive
 
-**Versione 24 novembre 2026** (riscritta il 20 ottobre, aggiornata il 3, il 10, il 17 e il 24 novembre). Questa lista è stata **riscritta** dopo la verifica sul Portale Cloud ACN (F17 in `fonti.md`). La versione del 13 ottobre conteneva quattro bersagli; due di essi (**EL.CO.** e **MYS**) sono risultati già qualificati QC2 con ISO 27001 — quindi **fuori bersaglio**, vedi sotto. La lista che segue è l'esito onesto di quella verifica, non l'elenco precedente.
+**Versione 15 dicembre 2026** (riscritta il 20 ottobre, aggiornata il 3, il 10, il 17 e il 24 novembre, il 15 dicembre: REKORDATA esclusa, F24). Questa lista è stata **riscritta** dopo la verifica sul Portale Cloud ACN (F17 in `fonti.md`). La versione del 13 ottobre conteneva quattro bersagli; due di essi (**EL.CO.** e **MYS**) sono risultati già qualificati QC2 con ISO 27001 — quindi **fuori bersaglio**, vedi sotto. La lista che segue è l'esito onesto di quella verifica, non l'elenco precedente.
 
 ## Il criterio di conferma (aggiornato)
 
@@ -56,7 +56,7 @@ Tutti sotto hanno **contratto in essere con un soggetto NIS sanitario**, documen
 | 3 | **LIZARD S.R.L.** | 01867040220 | Trento | 20+ anni, € 4,2 M (2025) | ASL Biella (teledidattica) | **ESCLUSO** — vende cyber security/cloud/managed service: **concorrente** (lizardnet.it, verificato 17/11/2026) |
 | 4 | **ME.S.I.S. S.R.L.** | 01252940430 | Macerata (MC) | **7 dipendenti**; € 997.115 (2024) | ASL Biella (TMM/Trasfusionale) | **candidato forte** — micro-impresa, sito mesis.it senza menzione ISO 27001; email diretta `mesis@mesis.it` |
 | 5 | **METROPOLIS S.R.L.** | 10368880158 | Assago (MI) | **12 dipendenti** (2025); € 2,76 M | ASL Biella (Punti Gialli); ASL Napoli 1, ASL Alessandria, Osp. San Raffaele, Cardarelli, Regione Lombardia, Comune di Roma/Bologna, IOV | **BERSAGLIO 3 — CONFERMATO (8/12)** — puntogiallo.it **e** registro Kompass espongono solo **ISO 9001:2015** (+UNI/PdR 125): nessuna ISO 27001, verificato su due fonti indipendenti. **Email dedicata pronta** (`metropolis-email-pronta.md`). Resta controllo positivo su registro Accredia e conferma P.IVA senza omonimia. Vedi F23 |
-| 6 | **REKORDATA S.R.L.** | 05185750014 | (da verificare) | (da verificare) | ASL Biella (FileMaker) | da completare |
+| 6 | **REKORDATA S.R.L.** | 05185750014 | Napoli | **85 dipendenti**; € 72,7 M (2025) | ASL Biella (FileMaker) | **ESCLUSO** — certificata **ISO/IEC 27001:2022** (+9001, +14001) dichiarata sul proprio sito `espresso.it` e confermata su akta.pro; **85 dipendenti**, 10 filiali, controllata R-Store S.p.A.; linea *Cybersecurity Solutions*/compliance = **semi-concorrente** (verificato 15/12/2026). Vedi F24 |
 | 7 | **SHORR KAN S.R.L.** | 07831320010 | Torino | **11–50 dipendenti** (22 su LinkedIn) | ASL Biella (Canopo, medicina del lavoro) | **ESCLUSO** — espone ISO 27001:2022 + 27017 + 27018 + 9001 (verificato 03/11/2026) |
 | 8 | **SYSTEM TECHNOLOGY S.R.L.** | 02387320985 | Botticino (BS) | 2 dipendenti | ASL Biella (MMG/PLS) | **DATO INATTENDIBILE** — la P.IVA corrisponde a una ditta CAD/CAM omonima, non al fornitore MMG/PLS: da risolvere sull'atto |
 | 9 | **BIM ITALIA / GPI S.P.A.** | 01944260221 | Trento | grande gruppo | ASL Biella, ASL V.C.O. | **ESCLUSO** — il check-up non è per un gruppo da migliaia di dipendenti |
