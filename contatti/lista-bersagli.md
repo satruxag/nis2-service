@@ -1,6 +1,6 @@
 # Lista bersagli — a chi si scrive
 
-**Versione 15 dicembre 2026** (riscritta il 20 ottobre, aggiornata il 3, il 10, il 17 e il 24 novembre, il 15 dicembre: REKORDATA esclusa, F24). Questa lista è stata **riscritta** dopo la verifica sul Portale Cloud ACN (F17 in `fonti.md`). La versione del 13 ottobre conteneva quattro bersagli; due di essi (**EL.CO.** e **MYS**) sono risultati già qualificati QC2 con ISO 27001 — quindi **fuori bersaglio**, vedi sotto. La lista che segue è l'esito onesto di quella verifica, non l'elenco precedente.
+**Versione 22 dicembre 2026** (riscritta il 20 ottobre, aggiornata il 3, il 10, il 17 e il 24 novembre, il 15 e il 22 dicembre: REKORDATA esclusa (F24), nuovo criterio «checklist NIS2 in gara» (F25). Questa lista è stata **riscritta** dopo la verifica sul Portale Cloud ACN (F17 in `fonti.md`). La versione del 13 ottobre conteneva quattro bersagli; due di essi (**EL.CO.** e **MYS**) sono risultati già qualificati QC2 con ISO 27001 — quindi **fuori bersaglio**, vedi sotto. La lista che segue è l'esito onesto di quella verifica, non l'elenco precedente.
 
 ## Il criterio di conferma (aggiornato)
 
@@ -121,3 +121,15 @@ Il criterio 2 è anche il modo per **trovarne di nuovi in fretta**: sul Portale 
 **Perché cambia il valore di questa lista.** Prima di oggi: due email pronte (ME.S.I.S., SINED) e un terzo bersaglio condizionato. Adesso: **tre email pronte e tre destinatari confermati**, ciascuno con un angolo diverso (contratto singolo / contratti multipli / merito tecnico). E soprattutto: **una scadenza a 3 settimane** (Referente CSIRT entro 31/12/2026, F22) che riguarda il *cliente* di ciascuno dei tre.
 
 **La lettura onesta.** Il valore marginale di scrivere un quarto materiale è ormai **quasi zero**: il collo di bottiglia non è più l'informazione, è l'invio. Tutto ciò che poteva essere preparato senza il titolare è preparato. Il file `AZIONE-15-MINUTI.md` esiste proprio per questo: rende il passo residuo meccanico (sostituire quattro segnaposto, inviare tre email, registrare gli esiti). **Un quarto bersaglio aggiungerebbe un'ora di lavoro e nessun euro.**
+
+## Criterio di ricerca nuovo — 22 dicembre 2026: la checklist NIS2 in gara è un contatto caldo (F25)
+
+Finora i destinatari si trovavano per **induzione**: da un contratto in essere si risale al fornitore. F25 apre una pista **diretta** e con meno concorrenza: **cercare le gare che hanno allegata la Checklist di Conformità ICT & Cybersecurity NIS2**, perché chi riceve quella lettera di invito ha *già* un documento da compilare con scadenza e valore di autodichiarazione.
+
+**Il segnale, verificabile in dieci minuti.** Una procedura di gara pubblica in cui, tra gli allegati, compare una delle stringhe: *«Checklist di Conformità»*, *«Clausole di gestione della compliance NIS2»*, *«Allegato … NIS2»*. Il caso concreto (ASL V.C.O., Det. 1042/2026 — F25) mostra che è già prassi di un soggetto NIS sanitario. Chi ha ricevuto l'invito ha la checklist in mano e un termine; chi non l'ha ancora visto la scopre quando perde l'appalto.
+
+**Perché è meglio dell'induzione.** (i) Il destinatario non va convinto che la NIS2 lo riguarda: la checklist è *nel suo fascicolo di gara*. (ii) La leva è in euro, non in astratto: un appalto da 1,5–1,7 M€ che si gioca (anche) sulla capacità di compilare la checklist. (iii) Il segmento è quello giusto — i fornitori che entrano in gare sanitarie/PA sono le stesse micro-imprese dei bersagli già verificati (ME.S.I.S. è ASL Biella: lo stesso tipo di fornitore).
+
+**Come si applica.** Cercare le gare del 2026 con allegato NIS2 (portali: Sintel/Aria, aslvco.it, portali acquisti di ASL e Aziende Ospedaliere) → risalire ai **fornitori invitati** (spesso nominati nella determina di aggiudicazione, con ragione sociale e P.IVA) → passare ciascuno per i quattro punti del criterio (senza ISO 27001, micro-impresa, cliente NIS provato dall'atto). Il primo invio non è più «a freddo»: cita l'allegato che il fornitore ha ricevuto.
+
+---
